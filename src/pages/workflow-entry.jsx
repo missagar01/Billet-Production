@@ -60,7 +60,7 @@ export default function WorkflowEntryPage() {
 
   // Google Apps Script URL
   const APPS_SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycbyxWc0X9zgyqgtfHfIlTplxFHEq2pe5IV46Ng0iJtzXvPlotLdQCyce92qd7iflmEuZTQ/exec"
+    "hhttps://script.google.com/macros/s/AKfycbwFmTQxMx81mRJzFHaNIKsLjePfOCFN9xn-pfKHafHqBS6CEpr1RRndgtU7mrAhMGX-UQ/exec"
 
   // Only render after first mount to prevent hydration mismatch
   useEffect(() => {

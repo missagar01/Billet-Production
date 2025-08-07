@@ -279,9 +279,9 @@ export default function ReceivingPage() {
   const { toast } = useToast()
 
   // Google Sheet ID and Apps Script URL
-  const SHEET_ID = "1Bu9dVCYBMwCBRwwtdxcNjOGVCtF6gIet_W82dwCq1B4"
+  const SHEET_ID = "1BSxLBElhiVv2q5k_Aa92nmvu6ppbuFVzrZPD1XpXCIs"
   const APPS_SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycbyxWc0X9zgyqgtfHfIlTplxFHEq2pe5IV46Ng0iJtzXvPlotLdQCyce92qd7iflmEuZTQ/exec"
+    "https://script.google.com/macros/s/AKfycbwFmTQxMx81mRJzFHaNIKsLjePfOCFN9xn-pfKHafHqBS6CEpr1RRndgtU7mrAhMGX-UQ/exec"
 
   const [historyRecords, setHistoryRecords] = useState([])
   const [pendingProductionRecords, setPendingProductionRecords] = useState([])
